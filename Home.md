@@ -14,4 +14,4 @@ This plugin integrates GAS and Enhanced Input to the existing Game Features and 
 * [UE Marketplace](https://unrealengine.com/marketplace/en-US/product/modular-game-features-extra-actions)
 * [Unreal Engine Forum](https://forums.unrealengine.com/t/free-modularfeatures-extraactions-plugin-modular-gas-enhanced-input-and-more/495400)
 * [Simple Example Project](https://github.com/lucoiso/MFA_ExampleProject/releases/tag/v1.0)
-* [Extra Example: Project Elementus](https://github.com/lucoiso/UEProject_Elementus) - Complete template with multiplayer support. Work in Progress but already using this plugin.
+* [Extra Example: Project Elementus](https://github.com/lucoiso/UEProject_Elementus) - Template with multiplayer support.
