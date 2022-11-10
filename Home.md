@@ -1,3 +1,7 @@
+_Note: v1.2.0 changed some things. The documentation will be updated soon!_
+
+---
+
 ## About
 
 ![image](https://user-images.githubusercontent.com/77353979/163046114-e8f33b34-456c-47a2-942a-1cbffcfcf6b6.png)
