@@ -1,17 +1,15 @@
 ## MF Extra Actions: Add Abilities
-
-![image](https://user-images.githubusercontent.com/77353979/163046339-31f39258-f81d-4c36-9c87-25667d6ec9c3.png)
+![image](https://user-images.githubusercontent.com/77353979/201475887-3d2955b0-6c79-43d4-bdab-63c425a12842.png)
 _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus)_
 
 1. **Target Pawn Class:** Pawn class that will receive the abilities.
 2. **Require Tags:** Required tags that this actor should own to apply the game framework.
-3. **Input Binding Owner:** Class that implemented the AbilityInputBinding interface.
-4. **InputID Enumeration Class:** Enumeration class to use as inputID provider to bind the abilities. _Note that this plugin currently only supports Blueprint Enumerations._
-5. **Ability Mapping:** Abilities to add and they binding settings.  
-5.1. **Ability Class:** Gameplay Ability class to add.  
-5.2. **Input Action:** Enhanced Input Action to bind to ability activation.  
-5.3. **Ability Level:** Ability level to add to target ability system component.  
-5.4. **InputID Value Name:** The same as Display Name in your InputID Enumeration Class.  
+3. **Input Binding Owner Override:** Class that implemented the IAbilityInputBinding interface.
+4. **Ability Mapping:** Abilities to add and they binding settings.  
+4.1. **Ability Class:** Gameplay Ability class to add.  
+4.2. **Input Action:** Enhanced Input Action to bind to ability activation.  
+4.3. **Ability Level:** Ability level to add to target ability system component.  
+4.4. **InputID Value Name:** The same as Display Name in your InputID Enumeration Class.  
 
 ## MF Extra Actions: Add Attribute
 
