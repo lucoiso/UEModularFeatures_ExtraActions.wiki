@@ -47,9 +47,9 @@ _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elemen
 6.2. **Ability Binding Data:** Ability binding informations that could be passed if the user wants to bind this action input to a ability activation without pass a Gameplay Ability.  
 6.2.1. **Setup Ability Input:** If true, will bind this Input Action with the respective binding mode via IAbilityInputBinding interface.  
 6.2.2. **InputID Value Name:** The same as Display Name in your InputID Enumeration Class.  
-6.2.2. **Ability Tags:** The ability tags of the ability we are trying to bind to this action.  
-6.2.2. **Ability Class:** The class of the ability we are trying to bind to this action.  
-6.2.2. **Find Ability Spec:** If true the plugin will try to find a existing ability spec with the specified ability class (Must specify the ability class!).  
+6.2.3. **Ability Tags:** The ability tags of the ability we are trying to bind to this action.  
+6.2.4. **Ability Class:** The class of the ability we are trying to bind to this action.  
+6.2.5. **Find Ability Spec:** If true the plugin will try to find a existing ability spec with the specified ability class (Must specify the ability class!).  
 6.3. **UFunction Bindings:** Binding informations to pass with this Input Action, this is necessary to bind this action to existing functions.  
 6.3.1. **Function Name:** UFunction name that this Input Action will bind.  
 6.3.2. **Triggers:** Trigger array referred to binding management.  
