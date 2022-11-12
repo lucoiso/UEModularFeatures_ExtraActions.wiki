@@ -1,6 +1,9 @@
-## Installation
-Just clone this repository or download the .zip file in the latest version and drop the files inside the 'Plugins/' folder of your project folder.
+## Installation (Github)
+Clone this repository or download the .zip file in the latest version from [Release page](https://github.com/lucoiso/UEModularFeatures_ExtraActions/releases) and drop the files inside the 'Plugins/' folder of your project folder.
 Note that if your project doesn't have a 'Plugins' folder, you can create one.
+
+## Installation (Unreal Marketplace)
+Download and install the plugin directly from [Unreal Marketplace](https://unrealengine.com/marketplace/en-US/product/modular-game-features-extra-actions).
 
 ## Ability Binding
 To bind a ability input, add the **AbilityInputBinding** interface to your **pawn or controller class** and implement the **SetupAbilityInputBinding** and **RemoveAbilityInputBinding** functions that comes with the interface. The plugin will call these functions to bind the abilities to the selected class.
