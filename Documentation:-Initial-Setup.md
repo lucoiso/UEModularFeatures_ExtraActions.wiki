@@ -6,9 +6,20 @@ Note that if your project doesn't have a 'Plugins' folder, you can create one.
 Download and install the plugin directly from [Unreal Marketplace](https://unrealengine.com/marketplace/en-US/product/modular-game-features-extra-actions).
 
 ## Ability Binding
-To bind a ability input, add the **AbilityInputBinding** interface to your **pawn or controller class** and implement the **SetupAbilityInputBinding** and **RemoveAbilityInputBinding** functions that comes with the interface. The plugin will call these functions to bind the abilities to the selected class.
+There are 4 options to bind abilities that you can choose on Project Settings -> Modular Features: Extra Actions. The choosen option will determine wich function from IAbilityInputBinding interface you'll need to implement on your input owner:
+1. Input ID: _SetupAbilityBindingByInput_  
+2. Ability Class: _SetupAbilityBindingByClass_  
+3. Ability Spec: _SetupAbilityBindingBySpec_  
+4. Ability Tags: _SetupAbilityBindingByTags_  
 
-_Please note that functions that come by interfaces doesn't have a body, you will need to create them._  
+The plugin will try to call these functions to bind the abilities to the selected class according to the selected option on Project Settings.
+
+And as you have a created function to add the abilities, you'll need to implement a way to remove them too, by using the function RemoveAbilityInputBinding from the same IAbilityInputBinding interface.
+
+C++ include: 
+```
+#include "AbilityInputBinding.h"
+```
 
 ## Add/Remove Framework Receiver
 Classes that can receive the framework need to send themselves as Game Framework Component Receiver and when they are ready to receive the framework, send the Game ActorReadyGame Framework Component Extension Event. This is necessary to enable the target actor to receive the Modular Features like Abilities, Components, etc.
