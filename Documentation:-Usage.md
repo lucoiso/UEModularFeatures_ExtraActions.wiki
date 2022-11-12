@@ -1,5 +1,5 @@
 ## MF Extra Actions: Add Abilities
-![image](https://user-images.githubusercontent.com/77353979/201475887-3d2955b0-6c79-43d4-bdab-63c425a12842.png)
+![image](https://user-images.githubusercontent.com/77353979/201475887-3d2955b0-6c79-43d4-bdab-63c425a12842.png)  
 _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus)_
 
 1. **Target Pawn Class:** Pawn class that will receive the abilities.
@@ -12,8 +12,7 @@ _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elemen
 4.4. **InputID Value Name:** The same as Display Name in your InputID Enumeration Class.  
 
 ## MF Extra Actions: Add Attribute
-
-![image](https://user-images.githubusercontent.com/77353979/163046427-a5f182ff-312e-4f57-8f52-3baf889c1858.png)  
+![image](https://user-images.githubusercontent.com/77353979/201475950-4ab60de1-2850-48e3-8647-f1b6493d2ef0.png)  
 _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus)_
 
 1. **Target Pawn Class:** Pawn class that will receive the abilities.
@@ -22,8 +21,7 @@ _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elemen
 4. **Initialization Data:** DataTable containing Attributes MetaData to initialize attributes.
 
 ## MF Extra Actions: Add Effects
-
-![image](https://user-images.githubusercontent.com/77353979/163046543-4fa03e29-cffc-4888-945c-da4120161ee7.png)
+![image](https://user-images.githubusercontent.com/77353979/163046543-4fa03e29-cffc-4888-945c-da4120161ee7.png)  
 _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus)_
 
 1. **Target Pawn Class:** Pawn class that will receive the abilities.
@@ -37,7 +35,7 @@ _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elemen
 
 ## MF Extra Actions: Add Enhanced Input Mapping
 
-![image](https://user-images.githubusercontent.com/77353979/163046626-8e5a0295-2770-4dc8-bc2c-6052b826d3d8.png)
+![image](https://user-images.githubusercontent.com/77353979/163046626-8e5a0295-2770-4dc8-bc2c-6052b826d3d8.png)  
 _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus)_
 
 1. **Target Pawn Class:** Pawn class that will receive the abilities.
