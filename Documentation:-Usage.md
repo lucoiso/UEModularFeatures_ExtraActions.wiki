@@ -34,8 +34,7 @@ _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elemen
 3.3.1. **Value (Float):** Set By Caller float value.  
 
 ## MF Extra Actions: Add Enhanced Input Mapping
-
-![image](https://user-images.githubusercontent.com/77353979/163046626-8e5a0295-2770-4dc8-bc2c-6052b826d3d8.png)  
+![image](https://user-images.githubusercontent.com/77353979/201476456-ce4b472b-2c29-4023-bbbb-e6e3f7b1a1ce.png)  
 _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus)_
 
 1. **Target Pawn Class:** Pawn class that will receive the abilities.
@@ -54,8 +53,7 @@ _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elemen
 6.3.2. **Triggers:** Trigger array referred to binding management.  
 
 ## MF Extra Actions: Spawn Actors
-
-![image](https://user-images.githubusercontent.com/77353979/163046662-4c19e978-4de8-47f4-8ae6-b422ada74a2b.png)
+![image](https://user-images.githubusercontent.com/77353979/163046662-4c19e978-4de8-47f4-8ae6-b422ada74a2b.png)  
 _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus)_
 
 1. **Target Level:** Map where this actor will be spawned.
