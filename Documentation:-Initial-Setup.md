@@ -5,6 +5,11 @@ Note that if your project doesn't have a 'Plugins' folder, you can create one.
 ## Installation (Unreal Marketplace)
 Download and install the plugin directly from [Unreal Marketplace](https://unrealengine.com/marketplace/en-US/product/modular-game-features-extra-actions).
 
+## Settings
+![image](https://user-images.githubusercontent.com/77353979/201475758-5df3e327-c511-4d6e-a97a-68445bb99228.png)
+
+Fill the settings with default parameters.
+
 ## Ability Binding
 There are 4 options to bind abilities that you can choose on Project Settings -> Modular Features: Extra Actions. The choosen option will determine wich function from IAbilityInputBinding interface you'll need to implement on your input owner:
 1. Input ID: _SetupAbilityBindingByInput_  
