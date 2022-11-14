@@ -4,7 +4,7 @@ _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elemen
 
 1. **Target Pawn Class:** Pawn class that will receive the abilities.
 2. **Require Tags:** Required tags that this actor should own to apply the game framework.
-3. **Input Binding Owner Override:** Class that implemented the IAbilityInputBinding interface.
+3. **Input Binding Owner Override:** Class that implemented the IMFEA_AbilityInputBinding interface.
 4. **Ability Mapping:** Abilities to add and they binding settings.  
 4.1. **Ability Class:** Gameplay Ability class to add.  
 4.2. **Input Action:** Enhanced Input Action to bind to ability activation.  
@@ -45,7 +45,7 @@ _Screenshot from [Project Elementus](https://github.com/lucoiso/UEProject_Elemen
 6. **Action Bindings:** Enhanced Input Actions that will be binded to target and they settings.  
 6.1. **Action Input:** Enhanced Input Action to bind.    
 6.2. **Ability Binding Data:** Ability binding informations that could be passed if the user wants to bind this action input to a ability activation without pass a Gameplay Ability.  
-6.2.1. **Setup Ability Input:** If true, will bind this Input Action with the respective binding mode via IAbilityInputBinding interface.  
+6.2.1. **Setup Ability Input:** If true, will bind this Input Action with the respective binding mode via IMFEA_AbilityInputBinding interface.  
 6.2.2. **InputID Value Name:** The same as Display Name in your InputID Enumeration Class.  
 6.2.3. **Ability Tags:** The ability tags of the ability we are trying to bind to this action.  
 6.2.4. **Ability Class:** The class of the ability we are trying to bind to this action.  
