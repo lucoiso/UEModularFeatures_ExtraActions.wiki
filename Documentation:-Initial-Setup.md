@@ -11,7 +11,7 @@ Download and install the plugin directly from [Unreal Marketplace](https://unrea
 Fill the settings with default parameters.
 
 ## Ability Binding
-There are 4 options to bind abilities that you can choose on Project Settings -> Modular Features: Extra Actions. The choosen option will determine wich function from IAbilityInputBinding interface you'll need to implement on your input owner:
+There are 4 options to bind abilities that you can choose on Project Settings -> Modular Features: Extra Actions. The choosen option will determine wich function from IMFEA_AbilityInputBinding interface you'll need to implement on your input owner:
 1. Input ID: _SetupAbilityBindingByInput_  
 2. Ability Class: _SetupAbilityBindingByClass_  
 3. Ability Spec: _SetupAbilityBindingBySpec_  
@@ -19,11 +19,11 @@ There are 4 options to bind abilities that you can choose on Project Settings ->
 
 The plugin will try to call these functions to bind the abilities to the selected class according to the selected option on Project Settings.
 
-And as you have a created function to add the abilities, you'll need to implement a way to remove them too, by using the function RemoveAbilityInputBinding from the same IAbilityInputBinding interface.
+And as you have a created function to add the abilities, you'll need to implement a way to remove them too, by using the function RemoveAbilityInputBinding from the same IMFEA_AbilityInputBinding interface.
 
 C++ include: 
 ```
-#include "AbilityInputBinding.h"
+#include "Interfaces/MFEA_AbilityInputBinding.h"
 ```
 
 ## Add/Remove Framework Receiver
